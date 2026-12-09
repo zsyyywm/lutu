@@ -1,0 +1,345 @@
+@import "tailwindcss";
+@import "leaflet/dist/leaflet.css";
+
+/* Enable class-based dark mode for Tailwind CSS v4 so manual + system modes both control dark:* */
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --canvas: #F5F5F7;
+    --surface: #FFFFFF;
+    --surface-subtle: #F5F5F7;
+    --surface-elevated: #FFFFFF;
+    --ink: #1D1D1F;
+    --ink-secondary: #6E6E73;
+    --ink-muted: #86868B;
+    --accent: #0071E3;
+    --accent-hover: #0077ED;
+    --border-hairline: rgba(0, 0, 0, 0.08);
+  }
+
+  .dark {
+    --canvas: #0D0F14;
+    --surface: #171B24;
+    --surface-subtle: #1F2430;
+    --surface-elevated: #272D3C;
+    --ink: #F5F5F7;
+    --ink-secondary: #A1A1AA;
+    --ink-muted: #8E8E93;
+    --accent: #0A84FF;
+    --accent-hover: #3B9BFF;
+    --border-hairline: rgba(255, 255, 255, 0.10);
+  }
+
+  html,
+  body,
+  #root {
+    height: 100%;
+    background-color: var(--canvas);
+    color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Helvetica Neue", sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    transition: background-color 0.2s ease, color 0.2s ease;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* macOS 空间毛玻璃悬浮表面 */
+.spatial-glass {
+  background: rgba(255, 255, 255, 0.78);
+  backdrop-filter: blur(28px) saturate(190%);
+  -webkit-backdrop-filter: blur(28px) saturate(190%);
+  border: 1px solid rgba(255, 255, 255, 0.72);
+  box-shadow:
+    0 12px 40px rgba(15, 23, 42, 0.10),
+    0 2px 8px rgba(15, 23, 42, 0.05),
+    inset 0 1px 0 rgba(255, 255, 255, 0.85);
+}
+
+.dark .spatial-glass {
+  background: rgba(23, 27, 36, 0.86);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  box-shadow:
+    0 12px 40px rgba(0, 0, 0, 0.45),
+    0 2px 8px rgba(0, 0, 0, 0.25),
+    inset 0 1px 0 rgba(255, 255, 255, 0.06);
+}
+
+.spatial-glass-dark {
+  background: rgba(24, 24, 27, 0.72);
+  backdrop-filter: blur(24px) saturate(180%);
+  -webkit-backdrop-filter: blur(24px) saturate(180%);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  box-shadow: 0 12px 36px rgba(0, 0, 0, 0.25);
+}
+
+.glass-bar {
+  background-color: rgba(255, 255, 255, 0.82);
+  backdrop-filter: saturate(185%) blur(24px);
+  -webkit-backdrop-filter: saturate(185%) blur(24px);
+}
+
+.dark .glass-bar {
+  background-color: rgba(15, 18, 25, 0.86);
+  border-color: rgba(255, 255, 255, 0.09);
+}
+
+/*
+ * Global dark-mode fallbacks for existing Apple-palette classes across all views & modals.
+ * Guarded with :not([class*="dark:..."]) so explicit Tailwind dark:* classes always take precedence.
+ */
+@layer utilities {
+  .dark .bg-\[\#F5F5F7\]:not([class*="dark:bg-"]) {
+    background-color: #0D0F14;
+  }
+
+  .dark .bg-\[\#F5F5F7\]\/50:not([class*="dark:bg-"]),
+  .dark .bg-\[\#F5F5F7\]\/60:not([class*="dark:bg-"]),
+  .dark .bg-\[\#F5F5F7\]\/70:not([class*="dark:bg-"]),
+  .dark .bg-\[\#F5F5F7\]\/80:not([class*="dark:bg-"]),
+  .dark .bg-\[\#F5F5F7\]\/90:not([class*="dark:bg-"]) {
+    background-color: #1F2533;
+  }
+
+  .dark .bg-\[\#FBFBFD\]:not([class*="dark:bg-"]) {
+    background-color: #131720;
+  }
+
+  .dark .hover\:bg-\[\#E8E8ED\]:hover:not([class*="dark:hover:bg-"]) {
+    background-color: #2B3242;
+  }
+
+  .dark .bg-\[\#E9EDF2\]:not([class*="dark:bg-"]) {
+    background-color: #0D0F14;
+  }
+
+  .dark .bg-white:not([class*="dark:bg-"]) {
+    background-color: #171B24;
+  }
+
+  .dark .bg-white\/75:not([class*="dark:bg-"]),
+  .dark .bg-white\/80:not([class*="dark:bg-"]),
+  .dark .bg-white\/85:not([class*="dark:bg-"]),
+  .dark .bg-white\/90:not([class*="dark:bg-"]),
+  .dark .bg-white\/92:not([class*="dark:bg-"]),
+  .dark .bg-white\/94:not([class*="dark:bg-"]),
+  .dark .bg-white\/95:not([class*="dark:bg-"]),
+  .dark .bg-white\/96:not([class*="dark:bg-"]),
+  .dark .bg-white\/98:not([class*="dark:bg-"]),
+  .dark .bg-white\/\[0\.96\]:not([class*="dark:bg-"]) {
+    background-color: rgba(23, 27, 36, 0.94);
+  }
+
+  .dark .hover\:bg-white:hover:not([class*="dark:hover:bg-"]) {
+    background-color: #222836;
+  }
+
+  .dark .bg-slate-50:not([class*="dark:bg-"]),
+  .dark .bg-slate-100:not([class*="dark:bg-"]) {
+    background-color: #1F2430;
+  }
+
+  .dark .bg-\[\#1D1D1F\]:not([class*="dark:bg-"]) {
+    background-color: #2A3142;
+  }
+
+  .dark .bg-black\/5:not([class*="dark:bg-"]),
+  .dark .bg-black\/8:not([class*="dark:bg-"]),
+  .dark .bg-black\/10:not([class*="dark:bg-"]),
+  .dark .bg-black\/\[0\.045\]:not([class*="dark:bg-"]),
+  .dark .bg-black\/\[0\.06\]:not([class*="dark:bg-"]) {
+    background-color: rgba(255, 255, 255, 0.08);
+  }
+
+  .dark .hover\:bg-black\/5:hover:not([class*="dark:hover:bg-"]),
+  .dark .hover\:bg-black\/6:hover:not([class*="dark:hover:bg-"]),
+  .dark .hover\:bg-black\/8:hover:not([class*="dark:hover:bg-"]),
+  .dark .hover\:bg-black\/10:hover:not([class*="dark:hover:bg-"]),
+  .dark .hover\:bg-black\/\[0\.02\]:hover:not([class*="dark:hover:bg-"]),
+  .dark .hover\:bg-black\/\[0\.03\]:hover:not([class*="dark:hover:bg-"]),
+  .dark .hover\:bg-black\/\[0\.04\]:hover:not([class*="dark:hover:bg-"]) {
+    background-color: rgba(255, 255, 255, 0.11);
+  }
+
+  .dark .hover\:bg-\[\#F5F5F7\]:hover:not([class*="dark:hover:bg-"]),
+  .dark .hover\:bg-\[\#F5F5F7\]\/60:hover:not([class*="dark:hover:bg-"]) {
+    background-color: rgba(255, 255, 255, 0.07);
+  }
+
+  .dark .focus\:bg-white:focus:not([class*="dark:focus:bg-"]),
+  .dark .focus-within\:bg-white:focus-within:not([class*="dark:focus-within:bg-"]) {
+    background-color: #202634;
+  }
+
+  .dark .text-\[\#1D1D1F\]:not([class*="dark:text-"]) {
+    color: #F5F5F7;
+  }
+
+  .dark .text-\[\#1D1D1F\]\/90:not([class*="dark:text-"]) {
+    color: rgba(245, 245, 247, 0.9);
+  }
+
+  .dark .text-\[\#6E6E73\]:not([class*="dark:text-"]) {
+    color: #A1A1AA;
+  }
+
+  .dark .text-\[\#86868B\]:not([class*="dark:text-"]) {
+    color: #8E8E93;
+  }
+
+  .dark .hover\:text-\[\#1D1D1F\]:hover:not([class*="dark:hover:text-"]) {
+    color: #FFFFFF;
+  }
+
+  .dark .placeholder\:text-\[\#86868B\]::placeholder {
+    color: #71717A;
+  }
+
+  .dark [class*="border-black/"]:not([class*="dark:border-"]) {
+    border-color: rgba(255, 255, 255, 0.10);
+  }
+
+  .dark [class*="hover:border-black/"]:hover:not([class*="dark:hover:border-"]) {
+    border-color: rgba(255, 255, 255, 0.22);
+  }
+
+  .dark [class*="divide-black/"] > :not(:last-child) {
+    border-color: rgba(255, 255, 255, 0.08);
+  }
+
+  /* Semantic soft status banners in dark mode */
+  .dark .bg-red-50:not([class*="dark:bg-"]) {
+    background-color: rgba(239, 68, 68, 0.14);
+  }
+  .dark .border-red-200:not([class*="dark:border-"]) {
+    border-color: rgba(239, 68, 68, 0.32);
+  }
+  .dark .text-red-700:not([class*="dark:text-"]),
+  .dark .text-red-800:not([class*="dark:text-"]) {
+    color: #FCA5A5;
+  }
+
+  .dark .bg-emerald-50:not([class*="dark:bg-"]),
+  .dark .bg-emerald-50\/70:not([class*="dark:bg-"]) {
+    background-color: rgba(16, 185, 129, 0.14);
+  }
+  .dark .border-emerald-200:not([class*="dark:border-"]) {
+    border-color: rgba(16, 185, 129, 0.32);
+  }
+  .dark .text-emerald-700:not([class*="dark:text-"]),
+  .dark .text-emerald-800:not([class*="dark:text-"]) {
+    color: #6EE7B7;
+  }
+
+  .dark .bg-amber-50:not([class*="dark:bg-"]),
+  .dark .bg-amber-100:not([class*="dark:bg-"]) {
+    background-color: rgba(245, 158, 11, 0.16);
+  }
+  .dark .border-amber-200:not([class*="dark:border-"]) {
+    border-color: rgba(245, 158, 11, 0.32);
+  }
+  .dark .text-amber-700:not([class*="dark:text-"]),
+  .dark .text-amber-800:not([class*="dark:text-"]) {
+    color: #FCD34D;
+  }
+}
+
+/* 自定义 Leaflet 地图容器与控件，彻底消除原生丑样式 */
+.leaflet-container {
+  font-family: inherit;
+  background: #F4F3EE !important;
+  outline: none;
+}
+
+.dark .leaflet-container {
+  background: #141923 !important;
+}
+
+.leaflet-container.map-picking-cursor {
+  cursor: crosshair !important;
+}
+
+.leaflet-control-attribution {
+  background: rgba(255, 255, 255, 0.72) !important;
+  backdrop-filter: blur(12px);
+  border-top-left-radius: 10px;
+  font-size: 10px !important;
+  color: #6E6E73 !important;
+  padding: 2px 8px !important;
+}
+
+.dark .leaflet-control-attribution {
+  background: rgba(15, 18, 25, 0.78) !important;
+  color: #A1A1AA !important;
+}
+
+.leaflet-control-attribution a {
+  color: #6E6E73 !important;
+}
+
+.dark .leaflet-control-attribution a {
+  color: #A1A1AA !important;
+}
+
+.leaflet-tooltip.lvtu-route-tooltip {
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(16px);
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  border-radius: 999px;
+  box-shadow: 0 4px 16px rgba(15, 23, 42, 0.10);
+  color: #1D1D1F;
+  font-size: 11px;
+  font-weight: 500;
+  padding: 3px 10px;
+  white-space: nowrap;
+}
+
+.dark .leaflet-tooltip.lvtu-route-tooltip {
+  background: rgba(23, 27, 36, 0.94);
+  border-color: rgba(255, 255, 255, 0.12);
+  color: #F5F5F7;
+}
+
+.leaflet-tooltip.lvtu-route-tooltip::before {
+  display: none;
+}
+
+/* macOS 极细滚动条 */
+::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(29, 29, 31, 0.15);
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(29, 29, 31, 0.28);
+}
+
+.dark ::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.18);
+}
+
+.dark ::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.32);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

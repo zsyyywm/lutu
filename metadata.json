@@ -1,0 +1,6 @@
+{
+  "name": "旅图 Agent",
+  "description": "中文多 Agent 旅行规划与行程编辑工作台，支持自主规划、攻略解析、地图时间线联动与调整建议对比确认。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

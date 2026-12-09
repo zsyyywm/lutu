@@ -1,0 +1,14 @@
+{
+  "title": "昆明一日游",
+  "city": "昆明",
+  "startDate": "2026-12-06",
+  "endDate": "2026-12-06",
+  "budget": 1000,
+  "estimatedCost": 0,
+  "summary": "手动创建，尚未添加地点",
+  "days": [{"date":"2026-12-06","title":"第一天","stops":[],"hotels":[],"meals":[],"routes":[]}],
+  "sources": [],
+  "warnings": [],
+  "weather": [],
+  "budgetItems": []
+}

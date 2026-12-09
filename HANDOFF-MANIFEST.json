@@ -1,0 +1,843 @@
+{
+  "sourceArchive": "旅图项目交付_20261208_最终版/lutu-source.zip",
+  "sourceArchiveSha256": "82bc60fda6845161ff72c375a2522b01355ba563532a9bd0628df0cccc3563ad",
+  "frontendFilesPreserved": 126,
+  "copiedFiles": [
+    {
+      "path": "docs/创建后编辑能力检查_2026-12-08.md",
+      "sourceEntry": "lutu-source/docs/创建后编辑能力检查_2026-12-08.md",
+      "sha256": "981c2ca68095b16f6ba346ea590fe9520c396a1c36ecb01f7f2fe5e54b97f388",
+      "bytes": 7920
+    },
+    {
+      "path": "docs/逻辑修复验收_2026-12-08.md",
+      "sourceEntry": "lutu-source/docs/逻辑修复验收_2026-12-08.md",
+      "sha256": "601a2d6dcf0260ec611beb817f873dad8a5866c73066f4fcc69c7b0912ee4f5d",
+      "bytes": 17439
+    },
+    {
+      "path": "docs/前端编辑逻辑说明.md",
+      "sourceEntry": "lutu-source/docs/前端编辑逻辑说明.md",
+      "sha256": "0b79a35febcd80b2e599aabb68b43967f5cb887ddddcb43d6e27b26e115833c2",
+      "bytes": 18809
+    },
+    {
+      "path": "docs/前端接口与数据契约.md",
+      "sourceEntry": "lutu-source/docs/前端接口与数据契约.md",
+      "sha256": "926c2e8303dc69ff941d06841531690a73c4959153a89b5e6b09dccf5a1a3551",
+      "bytes": 17913
+    },
+    {
+      "path": "docs/openapi/itinerary.json",
+      "sourceEntry": "lutu-source/docs/openapi/itinerary.json",
+      "sha256": "6d848a40d28a2e15b4c88cf5047176386c08e8d02d7d6b6f90279714724d4b9d",
+      "bytes": 38940
+    },
+    {
+      "path": "docs/openapi/planning.json",
+      "sourceEntry": "lutu-source/docs/openapi/planning.json",
+      "sha256": "3d8bc6a704d233eb1f1119cb14cca5234f9402a010d5fb2abdcacdd1df96d89d",
+      "bytes": 29224
+    },
+    {
+      "path": "docs/openapi/resources.json",
+      "sourceEntry": "lutu-source/docs/openapi/resources.json",
+      "sha256": "73fcbe03802bfc17cc3bd565a5ff4b8dc4767e0c3b179f4b6ce55977b2fe2a26",
+      "bytes": 15766
+    },
+    {
+      "path": "examples/manual-trip.json",
+      "sourceEntry": "lutu-source/examples/manual-trip.json",
+      "sha256": "f8c72d9b34179f6027c266bb237883922df4d7701e6e20cfada8141e530d6ea5",
+      "bytes": 373
+    },
+    {
+      "path": ".env.example",
+      "sourceEntry": "lutu-source/frontend/.env.example",
+      "sha256": "9488628694503a5e80cc67a07f5a33ffd2b1892fe457baf88f9e2065991904b3",
+      "bytes": 1006
+    },
+    {
+      "path": ".gitignore",
+      "sourceEntry": "lutu-source/frontend/.gitignore",
+      "sha256": "db691f14fcf678985362a42c6aedb581e42cd6bb99962ce1b44aea460fb2a4df",
+      "bytes": 73
+    },
+    {
+      "path": "bun.lock",
+      "sourceEntry": "lutu-source/frontend/bun.lock",
+      "sha256": "0562db9fba00fd0cbf5282741e1dae3d403fbd06608f840f721ea03a00bc32ae",
+      "bytes": 77081
+    },
+    {
+      "path": "index.html",
+      "sourceEntry": "lutu-source/frontend/index.html",
+      "sha256": "02ed504a072322c376af7d2c5d245ac482dcbfd6938f769c3b5e98e4bd8e94f6",
+      "bytes": 960
+    },
+    {
+      "path": "local-model-settings.mjs",
+      "sourceEntry": "lutu-source/frontend/local-model-settings.mjs",
+      "sha256": "b1accb38dbabfff07f68249100dc882317c1cf50d6c50fe9b6ec4a393b3a2557",
+      "bytes": 9349
+    },
+    {
+      "path": "metadata.json",
+      "sourceEntry": "lutu-source/frontend/metadata.json",
+      "sha256": "149cf61df397221ef088f5a1374389e77459e648b6451c13b84d3902c224734e",
+      "bytes": 293
+    },
+    {
+      "path": "package-lock.json",
+      "sourceEntry": "lutu-source/frontend/package-lock.json",
+      "sha256": "3626af1f3e788b7f00654dc806eb02385e14829a73adf5ff45792dc6a16d0751",
+      "bytes": 147697
+    },
+    {
+      "path": "package.json",
+      "sourceEntry": "lutu-source/frontend/package.json",
+      "sha256": "374daa6c8a261ccedd39bf014f2d1e3565d098af8729494c89a8fdc021c31508",
+      "bytes": 1279
+    },
+    {
+      "path": "public/assets/aistudio/__________c7524cc0.md",
+      "sourceEntry": "lutu-source/frontend/public/assets/aistudio/__________c7524cc0.md",
+      "sha256": "c7524cc0e10b211de2cffb89b9ffa7a4e09430d8d098b22204c9c40409659a77",
+      "bytes": 12298
+    },
+    {
+      "path": "public/assets/aistudio/_________3f6a7ad0.md",
+      "sourceEntry": "lutu-source/frontend/public/assets/aistudio/_________3f6a7ad0.md",
+      "sha256": "3f6a7ad072958832e2cb77da3537fe68f4856ef4c83c3da64ca87529f9f0b7fe",
+      "bytes": 6675
+    },
+    {
+      "path": "public/assets/aistudio/client_8164f763.ts",
+      "sourceEntry": "lutu-source/frontend/public/assets/aistudio/client_8164f763.ts",
+      "sha256": "8164f763a528af6db28dbdb5a65e339993ed9fc97d4eee8e395b9651327081c8",
+      "bytes": 7426
+    },
+    {
+      "path": "public/assets/aistudio/image_1d52fd7f.png",
+      "sourceEntry": "lutu-source/frontend/public/assets/aistudio/image_1d52fd7f.png",
+      "sha256": "1d52fd7fb645fa8b395f8e40b9cdb979c8c07f754e488ae051fd6a34992ab761",
+      "bytes": 145872
+    },
+    {
+      "path": "public/assets/aistudio/image_26e6772f.png",
+      "sourceEntry": "lutu-source/frontend/public/assets/aistudio/image_26e6772f.png",
+      "sha256": "26e6772f7bb60a1261f5f58eca956f76ebe2f68099a4eecc15bc4e0fc88d7aa0",
+      "bytes": 39456
+    },
+    {
+      "path": "public/assets/aistudio/image_58c1a83e.png",
+      "sourceEntry": "lutu-source/frontend/public/assets/aistudio/image_58c1a83e.png",
+      "sha256": "58c1a83edf2d4f98990236c2b2cf089f1bffe9e0c70916429cc50825cb84aebd",
+      "bytes": 695787
+    },
+    {
+      "path": "public/assets/aistudio/image_82276c95.png",
+      "sourceEntry": "lutu-source/frontend/public/assets/aistudio/image_82276c95.png",
+      "sha256": "82276c9557a3727d961a62c2a01275a02c751c286650456361c4405d1e407c9a",
+      "bytes": 13800
+    },
+    {
+      "path": "public/assets/aistudio/image_c2cc1f58.png",
+      "sourceEntry": "lutu-source/frontend/public/assets/aistudio/image_c2cc1f58.png",
+      "sha256": "c2cc1f58eaaadf68bea2c0178a0857e1c94a83327942bebd36b34e0d49702e51",
+      "bytes": 1905853
+    },
+    {
+      "path": "public/assets/aistudio/image_e3991918.png",
+      "sourceEntry": "lutu-source/frontend/public/assets/aistudio/image_e3991918.png",
+      "sha256": "e399191881b8dd4fce431bcb3cf5b4a7b35b154f45e5b97bbffd86b290df26c4",
+      "bytes": 123869
+    },
+    {
+      "path": "public/assets/aistudio/index_221f7c40.ts",
+      "sourceEntry": "lutu-source/frontend/public/assets/aistudio/index_221f7c40.ts",
+      "sha256": "221f7c4052210f65165bbff6008050032a2fc5b7e0aff24b7f8aea0a42bcf191",
+      "bytes": 91
+    },
+    {
+      "path": "public/assets/aistudio/models_43130ded.ts",
+      "sourceEntry": "lutu-source/frontend/public/assets/aistudio/models_43130ded.ts",
+      "sha256": "43130ded7906f7f1698b18686f466c74d0ebf00bdf5f980c68bfd416ca26db4a",
+      "bytes": 5768
+    },
+    {
+      "path": "public/assets/aistudio/planEditor_cf98feb5.ts",
+      "sourceEntry": "lutu-source/frontend/public/assets/aistudio/planEditor_cf98feb5.ts",
+      "sha256": "cf98feb599dd126636be3de1f0cb397556856d493f3dac8c11f4afceeccc3eaf",
+      "bytes": 22539
+    },
+    {
+      "path": "public/assets/aistudio/screenshot_1_1226d21f.png",
+      "sourceEntry": "lutu-source/frontend/public/assets/aistudio/screenshot_1_1226d21f.png",
+      "sha256": "1226d21ff28ecc4a8579cb0eb160b027c44df9f2a220033974bc15b1775e0598",
+      "bytes": 871419
+    },
+    {
+      "path": "public/assets/aistudio/screenshot_1_190247bb.png",
+      "sourceEntry": "lutu-source/frontend/public/assets/aistudio/screenshot_1_190247bb.png",
+      "sha256": "190247bb14e70645527dac0812ca10bf4f04db675bf8c834f1575824180d89e5",
+      "bytes": 1222883
+    },
+    {
+      "path": "public/assets/aistudio/screenshot_1_a9d19ef9.png",
+      "sourceEntry": "lutu-source/frontend/public/assets/aistudio/screenshot_1_a9d19ef9.png",
+      "sha256": "a9d19ef9655c2d4c32d32250b220c819a7847ed9617e0c99f2cbc4d5227973c3",
+      "bytes": 1225255
+    },
+    {
+      "path": "public/assets/aistudio/screenshot_2_1197546f.png",
+      "sourceEntry": "lutu-source/frontend/public/assets/aistudio/screenshot_2_1197546f.png",
+      "sha256": "1197546f52e473fd8e704b8559ebd678a9eee6016fc1450006ad6f6ff6a6d846",
+      "bytes": 1325692
+    },
+    {
+      "path": "public/assets/aistudio/screenshot_2_2b84bdff.png",
+      "sourceEntry": "lutu-source/frontend/public/assets/aistudio/screenshot_2_2b84bdff.png",
+      "sha256": "2b84bdff912614da49f9e3d62aee31cf01443ebf678da1b2b8de047b6ba99deb",
+      "bytes": 175762
+    },
+    {
+      "path": "public/assets/aistudio/screenshot_2_952e9203.png",
+      "sourceEntry": "lutu-source/frontend/public/assets/aistudio/screenshot_2_952e9203.png",
+      "sha256": "952e9203445bee85c9e63bbf568ab1a8080281ca6375d338cb50f3f53c03dd02",
+      "bytes": 1592507
+    },
+    {
+      "path": "public/assets/aistudio/screenshot_3_2e328ec4.png",
+      "sourceEntry": "lutu-source/frontend/public/assets/aistudio/screenshot_3_2e328ec4.png",
+      "sha256": "2e328ec4a075453021355d89a450831b8478f616ff27415b6d8539daf9336fe3",
+      "bytes": 1051262
+    },
+    {
+      "path": "public/assets/aistudio/screenshot_3_7b87ccba.png",
+      "sourceEntry": "lutu-source/frontend/public/assets/aistudio/screenshot_3_7b87ccba.png",
+      "sha256": "7b87ccba93db839102554143d07131b830afa7d1db701d28cf6596f3e55a8a85",
+      "bytes": 1034915
+    },
+    {
+      "path": "public/assets/aistudio/screenshot_3_b64ceaac.png",
+      "sourceEntry": "lutu-source/frontend/public/assets/aistudio/screenshot_3_b64ceaac.png",
+      "sha256": "b64ceaac4dd6b43de506db2cf77fc6a747f021da57528aece4b7c0c881e763ee",
+      "bytes": 224306
+    },
+    {
+      "path": "public/assets/aistudio/screenshot_4_e91655d6.png",
+      "sourceEntry": "lutu-source/frontend/public/assets/aistudio/screenshot_4_e91655d6.png",
+      "sha256": "e91655d6d60ac5f9e0851e3e5a7f2f27adb57bf8a5e4c2e1a5b499b6f6db7ac1",
+      "bytes": 202907
+    },
+    {
+      "path": "public/runtime-config.js",
+      "sourceEntry": "lutu-source/frontend/public/runtime-config.js",
+      "sha256": "dc157b0fca6b6fced7500b46d17916feb1cf9ec74e30c768b6f53c0c261bbaac",
+      "bytes": 144
+    },
+    {
+      "path": "README.md",
+      "sourceEntry": "lutu-source/frontend/README.md",
+      "sha256": "f6ace59b346b6d072d15cfe9f4a010078435d9ce393c6da20d57a1512980f0d4",
+      "bytes": 6997
+    },
+    {
+      "path": "server.mjs",
+      "sourceEntry": "lutu-source/frontend/server.mjs",
+      "sha256": "820517a202af9953c3106742bc0716021e6b164af5e64c0456f66f1933a72c6f",
+      "bytes": 1849
+    },
+    {
+      "path": "src/App.tsx",
+      "sourceEntry": "lutu-source/frontend/src/App.tsx",
+      "sha256": "ac38d5c4127ae41e4697ee8d952b105a5c7f127472fd44b925d78330a429746e",
+      "bytes": 27880
+    },
+    {
+      "path": "src/assets/images/china_coastal_island_1796610586312.jpg",
+      "sourceEntry": "lutu-source/frontend/src/assets/images/china_coastal_island_1796610586312.jpg",
+      "sha256": "773a707c9e578ea8824529cad2a2f38127b4bbfa5d0bb05d9eacdc0f2e839ec5",
+      "bytes": 1022045
+    },
+    {
+      "path": "src/assets/images/china_heritage_pavilion_1796610589643.jpg",
+      "sourceEntry": "lutu-source/frontend/src/assets/images/china_heritage_pavilion_1796610589643.jpg",
+      "sha256": "48b8470349aac1f753665672a3124bc8748ba9c60021263377c066cc78dcd325",
+      "bytes": 917013
+    },
+    {
+      "path": "src/assets/images/china_modern_waterfront_1796610585180.jpg",
+      "sourceEntry": "lutu-source/frontend/src/assets/images/china_modern_waterfront_1796610585180.jpg",
+      "sha256": "1d41674217fb41c31dc121541aae08e0d3fb5218f8e33ef54056229f3e108293",
+      "bytes": 839674
+    },
+    {
+      "path": "src/assets/images/dali_ancient_town_1796605681730.jpg",
+      "sourceEntry": "lutu-source/frontend/src/assets/images/dali_ancient_town_1796605681730.jpg",
+      "sha256": "c5055b0616042c94c329ea9ba4304e87e2f4accdadc3d02c05b04e4740f926a0",
+      "bytes": 990007
+    },
+    {
+      "path": "src/assets/images/dali_erhai_cover_1796605680787.jpg",
+      "sourceEntry": "lutu-source/frontend/src/assets/images/dali_erhai_cover_1796605680787.jpg",
+      "sha256": "547d90d7f76a74f5eb163dcbbf3803d370c2f55c3a74286e3ae0ec4f152cd2c0",
+      "bytes": 883291
+    },
+    {
+      "path": "src/assets/images/hangzhou_jiangnan_tea_1796605682743.jpg",
+      "sourceEntry": "lutu-source/frontend/src/assets/images/hangzhou_jiangnan_tea_1796605682743.jpg",
+      "sha256": "1381a80f3be614ead6d82cf7f6c741d81197e7d1192c53e06c5e072adca95d97",
+      "bytes": 1063568
+    },
+    {
+      "path": "src/assets/images/hangzhou_westlake_cover_1796605678439.jpg",
+      "sourceEntry": "lutu-source/frontend/src/assets/images/hangzhou_westlake_cover_1796605678439.jpg",
+      "sha256": "c1968d9e2be7f2825a4488e95bb62a7773b6185e6247a10043af70c66e86308d",
+      "bytes": 733205
+    },
+    {
+      "path": "src/assets/images/kunming_dianchi_cover_1796605677684.jpg",
+      "sourceEntry": "lutu-source/frontend/src/assets/images/kunming_dianchi_cover_1796605677684.jpg",
+      "sha256": "6189f117f65fea55bbd3965f71847272e17095b8e00282c4cf84776674e0a7df",
+      "bytes": 902990
+    },
+    {
+      "path": "src/assets/images/template_a_apple_editorial_1796607140641.jpg",
+      "sourceEntry": "lutu-source/frontend/src/assets/images/template_a_apple_editorial_1796607140641.jpg",
+      "sha256": "667131b44e53f2d23900d95a677020509d1c2830a6d12e501e3e0452c57570b6",
+      "bytes": 658424
+    },
+    {
+      "path": "src/assets/images/template_b_swiss_gallery_1796607142460.jpg",
+      "sourceEntry": "lutu-source/frontend/src/assets/images/template_b_swiss_gallery_1796607142460.jpg",
+      "sha256": "f6f6f30e6a0aa5094bfc357e881ea6b2a569f0b823dc503cd6e762bfa84f704e",
+      "bytes": 641359
+    },
+    {
+      "path": "src/assets/images/template_c_spatial_atlas_1796607142330.jpg",
+      "sourceEntry": "lutu-source/frontend/src/assets/images/template_c_spatial_atlas_1796607142330.jpg",
+      "sha256": "c6e7622650e4c29c4e1a4107c28b2e980f8674be55e57fb869c5743d30993da1",
+      "bytes": 942990
+    },
+    {
+      "path": "src/components/AddPlaceModal.tsx",
+      "sourceEntry": "lutu-source/frontend/src/components/AddPlaceModal.tsx",
+      "sha256": "0c37095f835cd6cdd8615c11b1b150dc8a9dbb7b43db7664b35e18b9330aa69b",
+      "bytes": 3972
+    },
+    {
+      "path": "src/components/AdvancedSettingsPanel.tsx",
+      "sourceEntry": "lutu-source/frontend/src/components/AdvancedSettingsPanel.tsx",
+      "sha256": "1a3edf08396c68a6705d7c88ddae43343d0c22a7dfa490b6d37b8a7661d3efff",
+      "bytes": 12626
+    },
+    {
+      "path": "src/components/AppleDatePicker.tsx",
+      "sourceEntry": "lutu-source/frontend/src/components/AppleDatePicker.tsx",
+      "sha256": "80dc4e9694b8d59e0c6540faa1b091ed87c475f1c1fdc8ba60cf7630559d5f4b",
+      "bytes": 20110
+    },
+    {
+      "path": "src/components/BudgetItemsEditor.tsx",
+      "sourceEntry": "lutu-source/frontend/src/components/BudgetItemsEditor.tsx",
+      "sha256": "d4763486d6e52e0817582aed96039c435629f1a7e59036ef51ccc0b8020a75a1",
+      "bytes": 4586
+    },
+    {
+      "path": "src/components/BudgetLimitEditor.tsx",
+      "sourceEntry": "lutu-source/frontend/src/components/BudgetLimitEditor.tsx",
+      "sha256": "c76f7b1524d5b13a041d84cb91b38b3e139212efa6565865a1a90ee3531de506",
+      "bytes": 2327
+    },
+    {
+      "path": "src/components/BudgetOverview.tsx",
+      "sourceEntry": "lutu-source/frontend/src/components/BudgetOverview.tsx",
+      "sha256": "5bff381617bbc2894f5142ae0e5d0ab938735d5389dfa3327ea4265e54dcd186",
+      "bytes": 1472
+    },
+    {
+      "path": "src/components/CoverPickerModal.tsx",
+      "sourceEntry": "lutu-source/frontend/src/components/CoverPickerModal.tsx",
+      "sha256": "1435703daaa9cdc1330afe40f2eaf675f54c3e6ff9b15c0319f83d44d49c8fef",
+      "bytes": 8913
+    },
+    {
+      "path": "src/components/HospitalityEditModal.tsx",
+      "sourceEntry": "lutu-source/frontend/src/components/HospitalityEditModal.tsx",
+      "sha256": "5f86e4383ad4a7d39e03e87f338964e7963156b5838df052edcb0356ee0a9ddb",
+      "bytes": 4235
+    },
+    {
+      "path": "src/components/PlaceSearchDrawer.tsx",
+      "sourceEntry": "lutu-source/frontend/src/components/PlaceSearchDrawer.tsx",
+      "sha256": "d3c61ef5fe6625a1859441ae8d416d438c03778670fb87f78a52d8c8fbbd69a3",
+      "bytes": 8489
+    },
+    {
+      "path": "src/components/PlanningFormView.tsx",
+      "sourceEntry": "lutu-source/frontend/src/components/PlanningFormView.tsx",
+      "sha256": "9fe126f3ce293cd15d7cc0b27c008eef6af5df79b941418ce0e5ae6c8147305e",
+      "bytes": 42925
+    },
+    {
+      "path": "src/components/SceneryImage.tsx",
+      "sourceEntry": "lutu-source/frontend/src/components/SceneryImage.tsx",
+      "sha256": "b0b9f44311f85980e1dead2b9d8fce99c20a60058a0486a0068d2c2d7efe9db1",
+      "bytes": 1032
+    },
+    {
+      "path": "src/components/SettingsView.tsx",
+      "sourceEntry": "lutu-source/frontend/src/components/SettingsView.tsx",
+      "sha256": "fd56c3c06414609c73fd5cf07a6f408859cbe1e3036c413e704558c23053af86",
+      "bytes": 11816
+    },
+    {
+      "path": "src/components/SpotCheckInModal.tsx",
+      "sourceEntry": "lutu-source/frontend/src/components/SpotCheckInModal.tsx",
+      "sha256": "9e4d6c5e08df34d9d0478dd6627273c42f58c4d48fce6d0042f5df64251203f6",
+      "bytes": 15429
+    },
+    {
+      "path": "src/components/SuggestionReviewView.tsx",
+      "sourceEntry": "lutu-source/frontend/src/components/SuggestionReviewView.tsx",
+      "sha256": "5f4120500c58008961ecc44ecd064037898cc60ef1796d9a92b25e65434ea576",
+      "bytes": 15477
+    },
+    {
+      "path": "src/components/TaskProgressView.tsx",
+      "sourceEntry": "lutu-source/frontend/src/components/TaskProgressView.tsx",
+      "sha256": "cf2dc9e33b0eff211d481c9796b91914d4aff4df1905d7a03ba2cc46a65c551d",
+      "bytes": 21981
+    },
+    {
+      "path": "src/components/TravelFootprintGlobe.tsx",
+      "sourceEntry": "lutu-source/frontend/src/components/TravelFootprintGlobe.tsx",
+      "sha256": "6c13f0c992f2360b778e1eb4d1738953976e02f8046fbd662bd464ba1454d24b",
+      "bytes": 32557
+    },
+    {
+      "path": "src/components/TravelFootprintMap.tsx",
+      "sourceEntry": "lutu-source/frontend/src/components/TravelFootprintMap.tsx",
+      "sha256": "a755e7f3c49cfdcc0dbcaa1cb3df760fa0b9e20d05c98642255be9e741385e66",
+      "bytes": 30936
+    },
+    {
+      "path": "src/components/TripBasicsEditor.tsx",
+      "sourceEntry": "lutu-source/frontend/src/components/TripBasicsEditor.tsx",
+      "sha256": "3d283c8b79d5cb08f818ffa19b1122b0424c1782b87fc7043f82ecd4b0e6f73b",
+      "bytes": 2568
+    },
+    {
+      "path": "src/components/TripCardCover.tsx",
+      "sourceEntry": "lutu-source/frontend/src/components/TripCardCover.tsx",
+      "sha256": "38a6374f654c7cc5c9da91a1655a9f1a1a494988f66dee6ad1840ab3bcae0d65",
+      "bytes": 5223
+    },
+    {
+      "path": "src/components/TripCompletionButton.tsx",
+      "sourceEntry": "lutu-source/frontend/src/components/TripCompletionButton.tsx",
+      "sha256": "f195854c0509559ec789bd504c29c92eb36bfaa8728c4a1c1c2ebd6a5a99134f",
+      "bytes": 2200
+    },
+    {
+      "path": "src/components/TripDetailView.tsx",
+      "sourceEntry": "lutu-source/frontend/src/components/TripDetailView.tsx",
+      "sha256": "21cc3cd3293d7489a2fcad9cae3a150a6e1501ad6e3ce2ad7f2169dbb46ba7c4",
+      "bytes": 89724
+    },
+    {
+      "path": "src/components/TripDurationEditor.tsx",
+      "sourceEntry": "lutu-source/frontend/src/components/TripDurationEditor.tsx",
+      "sha256": "4e08d5f272909ebcfd4d5829a013ca9e3a9c2af668126c6dba8b2366c909fcfc",
+      "bytes": 3629
+    },
+    {
+      "path": "src/components/TripGraphModal.tsx",
+      "sourceEntry": "lutu-source/frontend/src/components/TripGraphModal.tsx",
+      "sha256": "73049de91b883341957e9ee58ec3c323ea66c3421d218e003ec76733cbeda3fe",
+      "bytes": 11035
+    },
+    {
+      "path": "src/components/TripHistoryView.tsx",
+      "sourceEntry": "lutu-source/frontend/src/components/TripHistoryView.tsx",
+      "sha256": "93fb5de86181fd4aa693f2bf00393c6c3a9cfd34124f553eaf8e8320cce19b4c",
+      "bytes": 5936
+    },
+    {
+      "path": "src/components/TripMap.tsx",
+      "sourceEntry": "lutu-source/frontend/src/components/TripMap.tsx",
+      "sha256": "2e5c7886a8f6a7054f3bc257225942075d3a5e80f727a439ca37d5670ab80d74",
+      "bytes": 78652
+    },
+    {
+      "path": "src/components/TripPreferencesEditor.tsx",
+      "sourceEntry": "lutu-source/frontend/src/components/TripPreferencesEditor.tsx",
+      "sha256": "6c3577ed18c8d4e5d3fbf0c7203ed61ecc18c8b8ed02a1ec817d53bbbf06e348",
+      "bytes": 4556
+    },
+    {
+      "path": "src/components/TripsListView.tsx",
+      "sourceEntry": "lutu-source/frontend/src/components/TripsListView.tsx",
+      "sha256": "876fe2d6c26fcd30219150665c108b28a1383dd7b7706e64f14b68fcda70074c",
+      "bytes": 31858
+    },
+    {
+      "path": "src/components/TripSummaryModal.tsx",
+      "sourceEntry": "lutu-source/frontend/src/components/TripSummaryModal.tsx",
+      "sha256": "f268e7088bce7adc3d18c1d6a4382f4f6c08b7e2932f0a5ce3de112c7f93b757",
+      "bytes": 17505
+    },
+    {
+      "path": "src/config/env.ts",
+      "sourceEntry": "lutu-source/frontend/src/config/env.ts",
+      "sha256": "8e6725cbf2992612bb8fefd5b1ef19b16babea57f44372b80a6ee185d0be7557",
+      "bytes": 3520
+    },
+    {
+      "path": "src/demo/demoData.ts",
+      "sourceEntry": "lutu-source/frontend/src/demo/demoData.ts",
+      "sha256": "b779fe5a12611aacc7bbf65dfb1f53d93bb711d6457e19bc41809f1a743ce58d",
+      "bytes": 55211
+    },
+    {
+      "path": "src/demo/demoService.ts",
+      "sourceEntry": "lutu-source/frontend/src/demo/demoService.ts",
+      "sha256": "7ccda764a5eb3c317aca214989cf4bdd88cdac66a4515380174f8e0a6a243508",
+      "bytes": 51243
+    },
+    {
+      "path": "src/index.css",
+      "sourceEntry": "lutu-source/frontend/src/index.css",
+      "sha256": "ab3532cf2f79dbd4c930e856f742b752372c6959025009beba029164db1401cf",
+      "bytes": 9630
+    },
+    {
+      "path": "src/main.tsx",
+      "sourceEntry": "lutu-source/frontend/src/main.tsx",
+      "sha256": "7447faea255a80137f01ade02d833140344ee4a315ad71b0f834c92fa01464a9",
+      "bytes": 343
+    },
+    {
+      "path": "src/sdk/client.ts",
+      "sourceEntry": "lutu-source/frontend/src/sdk/client.ts",
+      "sha256": "8c5b88797fc01c5de3900de6c4927ec7c40958a230dc9af8443cb06da7991b0f",
+      "bytes": 9670
+    },
+    {
+      "path": "src/sdk/index.ts",
+      "sourceEntry": "lutu-source/frontend/src/sdk/index.ts",
+      "sha256": "221f7c4052210f65165bbff6008050032a2fc5b7e0aff24b7f8aea0a42bcf191",
+      "bytes": 91
+    },
+    {
+      "path": "src/sdk/models.ts",
+      "sourceEntry": "lutu-source/frontend/src/sdk/models.ts",
+      "sha256": "d6178a4c4298757f05eb30db42a31e023e8362807f09866aadaed33485efca47",
+      "bytes": 6424
+    },
+    {
+      "path": "src/sdk/planEditor.ts",
+      "sourceEntry": "lutu-source/frontend/src/sdk/planEditor.ts",
+      "sha256": "6f82c9ba3267f7e7b65807830691847bc870fad19a145472209d5810dbd33680",
+      "bytes": 37570
+    },
+    {
+      "path": "src/services/localModelSettings.ts",
+      "sourceEntry": "lutu-source/frontend/src/services/localModelSettings.ts",
+      "sha256": "ce3ea2c2ea664202a91f7945baa77228f69e256643ae745e5d425467cbd6adf0",
+      "bytes": 1186
+    },
+    {
+      "path": "src/services/saveTaskPreview.ts",
+      "sourceEntry": "lutu-source/frontend/src/services/saveTaskPreview.ts",
+      "sha256": "a2ffde06dd11d9be4a034c81cc89f5d23f121d514cfa9997596d6a4184f50120",
+      "bytes": 1563
+    },
+    {
+      "path": "src/services/travelService.ts",
+      "sourceEntry": "lutu-source/frontend/src/services/travelService.ts",
+      "sha256": "5f361c121371ca78eebf27e88b229f76657850c52a40110b58c772505213e399",
+      "bytes": 1417
+    },
+    {
+      "path": "src/services/tripMemoryStore.ts",
+      "sourceEntry": "lutu-source/frontend/src/services/tripMemoryStore.ts",
+      "sha256": "3ae3b9c7a569a95c12278c85f94f348b351a9157a9bd7369e260dd7def47f00d",
+      "bytes": 4933
+    },
+    {
+      "path": "src/utils/amapLoader.ts",
+      "sourceEntry": "lutu-source/frontend/src/utils/amapLoader.ts",
+      "sha256": "1701778aa507ec27082f2711a1e436c9cd9aa7cd2f9bd02a887c1ab142f03bbd",
+      "bytes": 11720
+    },
+    {
+      "path": "src/utils/budgetComparison.ts",
+      "sourceEntry": "lutu-source/frontend/src/utils/budgetComparison.ts",
+      "sha256": "98c45720ed2987ae47383c57fa7052fe1b3bba574bd9c41e5b22f8e2784f5652",
+      "bytes": 602
+    },
+    {
+      "path": "src/utils/checkins.ts",
+      "sourceEntry": "lutu-source/frontend/src/utils/checkins.ts",
+      "sha256": "8283092d5c42f8d432a9dd4c7b92fbea0aebef2ed76ecb9b4cdd457cf4652b88",
+      "bytes": 3529
+    },
+    {
+      "path": "src/utils/chinaCities.ts",
+      "sourceEntry": "lutu-source/frontend/src/utils/chinaCities.ts",
+      "sha256": "ae347f381832e303d899f8b7e3ced83908d6d7761cee6359699d34a000f66232",
+      "bytes": 8929
+    },
+    {
+      "path": "src/utils/footprintAggregation.ts",
+      "sourceEntry": "lutu-source/frontend/src/utils/footprintAggregation.ts",
+      "sha256": "e6dc10d0fe4eb1b653742b17c2e9d3b9cc7c326acbc934ab4381e07e62b9123e",
+      "bytes": 1630
+    },
+    {
+      "path": "src/utils/footprintCities.ts",
+      "sourceEntry": "lutu-source/frontend/src/utils/footprintCities.ts",
+      "sha256": "070a85a5bc58daf0c60e0bbe9c8f6134775249a7ac06d615e80e81cb492a0c10",
+      "bytes": 1325
+    },
+    {
+      "path": "src/utils/format.ts",
+      "sourceEntry": "lutu-source/frontend/src/utils/format.ts",
+      "sha256": "57f6734efb139999d0031b4b160f9a59c490386cfda9a3f63eac529b7d869716",
+      "bytes": 16612
+    },
+    {
+      "path": "src/utils/localDate.ts",
+      "sourceEntry": "lutu-source/frontend/src/utils/localDate.ts",
+      "sha256": "977f9c75f1944e6fb98c9196815dc7a7f830c671868bccce1d65b2f14bd418d3",
+      "bytes": 311
+    },
+    {
+      "path": "src/utils/mapPlaceSelection.ts",
+      "sourceEntry": "lutu-source/frontend/src/utils/mapPlaceSelection.ts",
+      "sha256": "38f92336e7a03893e546c5bd03893c37b080e94acdf7f98bef581c9c420acdbb",
+      "bytes": 2392
+    },
+    {
+      "path": "src/utils/openGeoService.ts",
+      "sourceEntry": "lutu-source/frontend/src/utils/openGeoService.ts",
+      "sha256": "563d5fcb4ef548554bcddd81622ae92ec44c46c4a9c8a0aea08cebac7a141579",
+      "bytes": 23824
+    },
+    {
+      "path": "src/utils/planningPrefill.ts",
+      "sourceEntry": "lutu-source/frontend/src/utils/planningPrefill.ts",
+      "sha256": "076d55138c677897384bd2e7e8415916b1ae3f6652f6a8e4460cd6e329f7f8be",
+      "bytes": 2818
+    },
+    {
+      "path": "src/utils/theme.ts",
+      "sourceEntry": "lutu-source/frontend/src/utils/theme.ts",
+      "sha256": "afffb66e59c14f36376ddfb3a9b71dae390fb223b729175cd24d4bf768a65465",
+      "bytes": 1617
+    },
+    {
+      "path": "src/utils/tripMemories.ts",
+      "sourceEntry": "lutu-source/frontend/src/utils/tripMemories.ts",
+      "sha256": "37ae10ba2974a0534823f549eb10793109305f698f3c21dd6ac8ee2a92aae174",
+      "bytes": 6125
+    },
+    {
+      "path": "src/utils/tripPreferences.ts",
+      "sourceEntry": "lutu-source/frontend/src/utils/tripPreferences.ts",
+      "sha256": "db868b664dafce0ee41ebaedf6ecdc76ab60131831b424e4c6ef015c1057a4d4",
+      "bytes": 1661
+    },
+    {
+      "path": "tests/browser/footprint.html",
+      "sourceEntry": "lutu-source/frontend/tests/browser/footprint.html",
+      "sha256": "ec3f018713f2b549a272e7d2cd41c0366b5eafd9624332dea2a5d8ba62c4784a",
+      "bytes": 312
+    },
+    {
+      "path": "tests/browser/footprint.tsx",
+      "sourceEntry": "lutu-source/frontend/tests/browser/footprint.tsx",
+      "sha256": "118e406b6125f98ee74bd70bfd5999631f552d05e293427961035ddeddad1ed4",
+      "bytes": 2122
+    },
+    {
+      "path": "tests/browser/live-budget-duration.mjs",
+      "sourceEntry": "lutu-source/frontend/tests/browser/live-budget-duration.mjs",
+      "sha256": "eab0c18a903ae606c4566850ee50da5f908db6b7ec1c90df7a7ab3f28ae552eb",
+      "bytes": 9410
+    },
+    {
+      "path": "tests/browser/live-editable-trip.mjs",
+      "sourceEntry": "lutu-source/frontend/tests/browser/live-editable-trip.mjs",
+      "sha256": "606545281cec889232ddc6d31673e092d073deab7da9db7f424cacd6d1603a0a",
+      "bytes": 16650
+    },
+    {
+      "path": "tests/browser/local-backend.html",
+      "sourceEntry": "lutu-source/frontend/tests/browser/local-backend.html",
+      "sha256": "8f7297ea3df833bb1813ee338a8fa42cb7a1d689936f2ecfb7a4d22c3e16bddc",
+      "bytes": 692
+    },
+    {
+      "path": "tests/browser/local-backend.ts",
+      "sourceEntry": "lutu-source/frontend/tests/browser/local-backend.ts",
+      "sha256": "6f6225810745ad443eaa194d3f8194105f7ea70332596c97304073fbd007bc4d",
+      "bytes": 1811
+    },
+    {
+      "path": "tests/browser/local-file-config.mjs",
+      "sourceEntry": "lutu-source/frontend/tests/browser/local-file-config.mjs",
+      "sha256": "21dd8e14078b5735e4c4843efd36fae81c3c7cec0e6ce21e1192d75567d45f76",
+      "bytes": 4133
+    },
+    {
+      "path": "tests/browser/logic-regression.mjs",
+      "sourceEntry": "lutu-source/frontend/tests/browser/logic-regression.mjs",
+      "sha256": "29dfd100868369de09c7d7644e5dd69711e8eab4280a63b3ad457f0eb5e55e20",
+      "bytes": 13936
+    },
+    {
+      "path": "tests/budgetComparison.test.mjs",
+      "sourceEntry": "lutu-source/frontend/tests/budgetComparison.test.mjs",
+      "sha256": "af71c31397609aacd447484e9c862b1001d13fa40a677122c7cdfc19b4632268",
+      "bytes": 1437
+    },
+    {
+      "path": "tests/dataMode.test.mjs",
+      "sourceEntry": "lutu-source/frontend/tests/dataMode.test.mjs",
+      "sha256": "5f0230e3ea0d7538791698b85a2bca16f8fece6d5a1fc1b0618ee580402108d1",
+      "bytes": 2562
+    },
+    {
+      "path": "tests/demoService.test.mjs",
+      "sourceEntry": "lutu-source/frontend/tests/demoService.test.mjs",
+      "sha256": "8141995727313c07440436a5fc95ae433f21005bde316b3871b92afde9489c06",
+      "bytes": 11662
+    },
+    {
+      "path": "tests/footprintCities.test.mjs",
+      "sourceEntry": "lutu-source/frontend/tests/footprintCities.test.mjs",
+      "sha256": "e669b8a395e1f2a4aa2db4f30ba320bc7caca3e1360883396eb84b7bfb15064b",
+      "bytes": 1233
+    },
+    {
+      "path": "tests/hospitalityEditModal.test.mjs",
+      "sourceEntry": "lutu-source/frontend/tests/hospitalityEditModal.test.mjs",
+      "sha256": "49597d1090cc18c9ddf90710afdbfb0e3d7119a0cde0a4521f995cc3c407d54f",
+      "bytes": 1368
+    },
+    {
+      "path": "tests/localClientConfig.test.mjs",
+      "sourceEntry": "lutu-source/frontend/tests/localClientConfig.test.mjs",
+      "sha256": "10e31b3771ca0a8230e7b3a5defb852b9ca3a17ae4a99486b7ef801be79f84cf",
+      "bytes": 4535
+    },
+    {
+      "path": "tests/localDate.test.mjs",
+      "sourceEntry": "lutu-source/frontend/tests/localDate.test.mjs",
+      "sha256": "a62aa08790153ecfe243ce732ae399b2e62338342a5d542ce959d9ec0c61eb62",
+      "bytes": 1925
+    },
+    {
+      "path": "tests/localModelSettings.test.mjs",
+      "sourceEntry": "lutu-source/frontend/tests/localModelSettings.test.mjs",
+      "sha256": "4170bbd7b0ab69e2557388ed866449a93e0ebfb7f15e704af8191049827fe09f",
+      "bytes": 5283
+    },
+    {
+      "path": "tests/mapPlaceSelection.test.mjs",
+      "sourceEntry": "lutu-source/frontend/tests/mapPlaceSelection.test.mjs",
+      "sha256": "5a5ce63dfd3ad53c86613a3efc202149efc3d9b07a934364d22cb8ca7c5289ab",
+      "bytes": 2983
+    },
+    {
+      "path": "tests/planningPrefill.test.mjs",
+      "sourceEntry": "lutu-source/frontend/tests/planningPrefill.test.mjs",
+      "sha256": "1ab3fead7c95ac13b9878cc64a20e365e6a045053fea604b5b894b454fd3d23d",
+      "bytes": 3836
+    },
+    {
+      "path": "tests/saveTaskPreview.test.mjs",
+      "sourceEntry": "lutu-source/frontend/tests/saveTaskPreview.test.mjs",
+      "sha256": "f9d7ea791eccf8373d4c0cfd24a04d1c8c9003179920711ac59dec5710c9f7ba",
+      "bytes": 4346
+    },
+    {
+      "path": "tests/server.test.mjs",
+      "sourceEntry": "lutu-source/frontend/tests/server.test.mjs",
+      "sha256": "b613465dcda4ea425c5a26406331a071162e732e37c7aceb64b931585c7a803e",
+      "bytes": 5752
+    },
+    {
+      "path": "tests/theme.test.mjs",
+      "sourceEntry": "lutu-source/frontend/tests/theme.test.mjs",
+      "sha256": "ceddc9e79818c266fc9d25aaab7185965111f667c9395f5819426930fcd1d737",
+      "bytes": 2049
+    },
+    {
+      "path": "tests/tripCompletion.test.mjs",
+      "sourceEntry": "lutu-source/frontend/tests/tripCompletion.test.mjs",
+      "sha256": "247b4bb5f000528d0158e3f729d427322e8a24c29d77f4f09afd3bfc7fccaf36",
+      "bytes": 7153
+    },
+    {
+      "path": "tests/tripMemory.test.mjs",
+      "sourceEntry": "lutu-source/frontend/tests/tripMemory.test.mjs",
+      "sha256": "b4f45e868e96ffee501241baaef8acf65ba208a108dbabea8057bf897d651106",
+      "bytes": 14304
+    },
+    {
+      "path": "tests/tripPreferences.test.mjs",
+      "sourceEntry": "lutu-source/frontend/tests/tripPreferences.test.mjs",
+      "sha256": "ab6aa1352b186c8aea6fb858e02b63583cbd6ab21c531de67dc7deca0629dd28",
+      "bytes": 3846
+    },
+    {
+      "path": "tsconfig.json",
+      "sourceEntry": "lutu-source/frontend/tsconfig.json",
+      "sha256": "7cf8550e64914b9e6aae0b6c040dee0a1664c19d665e3a81b104e545713248f4",
+      "bytes": 571
+    },
+    {
+      "path": "vite.config.ts",
+      "sourceEntry": "lutu-source/frontend/vite.config.ts",
+      "sha256": "97ba0dd25a861aa781260337285c208aa0d5455b855044ab314a5a9b809161bb",
+      "bytes": 2353
+    },
+    {
+      "path": "LICENSE",
+      "sourceEntry": "lutu-source/LICENSE",
+      "sha256": "189b1af95d661151e054cea10c91b3d754e4de4d3fecfb074c1fb29476f7167b",
+      "bytes": 18431
+    },
+    {
+      "path": "licenses/JChatMind-MIT.txt",
+      "sourceEntry": "lutu-source/licenses/JChatMind-MIT.txt",
+      "sha256": "59334baad885da184cbe90ac4ceb9b7c5a38cadf8dc85b54c2ef44fd39b17ecd",
+      "bytes": 1091
+    },
+    {
+      "path": "THIRD_PARTY_NOTICES.md",
+      "sourceEntry": "lutu-source/THIRD_PARTY_NOTICES.md",
+      "sha256": "8a0c394eb74c1004a0574586e12e3ae0106c3f56850eea350b9500d026ce2ecf",
+      "bytes": 1318
+    }
+  ],
+  "addedFiles": [
+    ".env",
+    "AI_STUDIO_HANDOFF.md",
+    "HANDOFF-MANIFEST.json"
+  ],
+  "codeChanges": false,
+  "verification": {
+    "typecheck": "npm run lint: passed",
+    "build": "npm run build: passed",
+    "dependencyEnvironment": "Existing local node_modules with identical package-lock.json; temporary dependency junction and generated dist excluded from archive",
+    "frontendSourceIntegrity": "126 of 126 original frontend files match source archive SHA-256",
+    "googleAIStudioImport": "Not performed",
+    "newPaidModelCalls": 0
+  }
+}
